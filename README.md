@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="500" height="386" alt="bf3e3a37-dc8d-48fc-bc9e-26d8297b52c0_removalai_preview" src="https://github.com/user-attachments/assets/2fa071e7-e9c1-4420-b767-4dfaa1ceba4d" />
+<img width="600" height="480" alt="98ce889b-505b-4f60-9a16-e14d7977fb27_removalai_preview" src="https://github.com/user-attachments/assets/aeca6b22-b9c0-45d1-b27f-310b93bcafe8" />
 
 ㅤㅤㅤㅤ𝘤𝘢𝘭𝘭 𝘮𝘦 𝘴𝘰𝘳𝘷𝘺𝘯ㅤㅤ 𝘴𝘩𝘦/𝘩𝘦𝘳 ㅤㅤ𝘪𝘸𝘦𝘤ㅤㅤ꒰১ ໒꒱
 𝘢𝘥𝘶𝘭𝘵 ㅤㅤㅤㅤㅤㅤㅤㅤ𝘪 𝘭𝘰𝘷𝘦 𝘯𝘰𝘦𝘭𝘭𝘦 𝘴𝘰 𝘮𝘶𝘤𝘩ㅤㅤㅤㅤ 𝘧𝘦𝘦𝘭 𝘧𝘳𝘦𝘦 𝘵𝘰 𝘤+𝘩 𝘮𝘦, 𝘥𝘰𝘯'𝘵 𝘩𝘦𝘴𝘪𝘵𝘢𝘵𝘦! 
